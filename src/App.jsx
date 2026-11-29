@@ -4,7 +4,7 @@ import {
   ShieldCheck, Sparkles, Star, WashingMachine, X, ChevronDown
 } from "lucide-react";
 
-const WHATSAPP_NUMBER = "6281234567890"; // Ganti dengan nomor WhatsApp bisnis, format internasional tanpa +
+const WHATSAPP_NUMBER = "628978626816"; // Ganti dengan nomor WhatsApp bisnis, format internasional tanpa +
 const BUSINESS_ADDRESS = "Isi alamat outlet atau area layanan Anda";
 const INSTAGRAM_URL = "https://instagram.com/"; // Ganti dengan akun Instagram bisnis
 
