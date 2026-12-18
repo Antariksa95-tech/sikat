@@ -28,7 +28,7 @@ const faqs = [
   ["Apakah noda atau warna menguning pasti hilang?", "Hasil dapat berbeda tergantung material, usia noda, dan kondisi sepatu. Kami tidak menjanjikan hasil 100% untuk setiap kasus."],
 ];
 
-function waLink(message = "Halo Sikat., saya ingin bertanya tentang layanan cuci sepatu.") {
+function waLink(message = "Halo Langkah Segar., saya ingin bertanya tentang layanan cuci sepatu.") {
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
 }
 
@@ -46,7 +46,7 @@ function App() {
 
   const submitBooking = (e) => {
     e.preventDefault();
-    const msg = `Halo Sikat., saya ingin konsultasi/pesan layanan.\nNama: ${form.name}\nLayanan: ${form.service}\nJenis sepatu: ${form.shoe || "-"}\nCatatan: ${form.note || "-"}`;
+    const msg = `Halo Langkah Segar., saya ingin konsultasi/pesan layanan.\nNama: ${form.name}\nLayanan: ${form.service}\nJenis sepatu: ${form.shoe || "-"}\nCatatan: ${form.note || "-"}`;
     window.open(waLink(msg), "_blank", "noopener,noreferrer");
   };
 
@@ -59,7 +59,7 @@ function App() {
           {["Layanan", "Cara Kerja", "Tentang", "FAQ"].map((item, i) =>
             <a key={item} href={["#layanan", "#cara-kerja", "#tentang", "#faq"][i]} onClick={() => setMenuOpen(false)}>{item}</a>
           )}
-          <a className="nav-cta" href={waLink("Halo Sikat., saya ingin konsultasi layanan cuci sepatu.")} target="_blank" rel="noreferrer">Pesan sekarang <ArrowUpRight size={16}/></a>
+          <a className="nav-cta" href={waLink("Halo Langkah Segar., saya ingin konsultasi layanan cuci sepatu.")} target="_blank" rel="noreferrer">Pesan sekarang <ArrowUpRight size={16}/></a>
         </nav>
       </div>
     </header>
@@ -131,7 +131,7 @@ function App() {
               <h3>{s.name}</h3><p>{s.desc}</p>
               <div className="service-meta"><span><Clock3 size={15}/> {s.time}</span><span>{s.tag}</span></div>
               <div className="service-price">{s.price}</div>
-              <a href={waLink(`Halo Sikat., saya tertarik dengan layanan ${s.name}. Bisa minta informasi lebih lanjut?`)} target="_blank" rel="noreferrer" className="service-link">Tanya layanan <ArrowUpRight size={17}/></a>
+              <a href={waLink(`Halo Langkah Segar., saya tertarik dengan layanan ${s.name}. Bisa minta informasi lebih lanjut?`)} target="_blank" rel="noreferrer" className="service-link">Tanya layanan <ArrowUpRight size={17}/></a>
             </article>)}
           </div>
           <p className="price-note">*Harga dan estimasi di atas merupakan contoh awal. Silakan sesuaikan dengan daftar harga resmi Sikat.</p>
@@ -156,12 +156,12 @@ function App() {
 
       <section className="section faq-section" id="faq">
         <div className="container faq-grid">
-          <div><div className="eyebrow">GOOD TO KNOW</div><h2>Punya pertanyaan?<br/><span>Kami siap bantu.</span></h2><p>Belum yakin layanan mana yang cocok? Ceritakan kondisi sepatumu kepada kami.</p><a className="text-link" href={waLink("Halo Sikat., saya ingin bertanya tentang layanan.")} target="_blank" rel="noreferrer">Tanya tim Sikat. <ArrowUpRight size={16}/></a></div>
+          <div><div className="eyebrow">GOOD TO KNOW</div><h2>Punya pertanyaan?<br/><span>Kami siap bantu.</span></h2><p>Belum yakin layanan mana yang cocok? Ceritakan kondisi sepatumu kepada kami.</p><a className="text-link" href={waLink("Halo Langkah Segar., saya ingin bertanya tentang layanan.")} target="_blank" rel="noreferrer">Tanya tim Sikat. <ArrowUpRight size={16}/></a></div>
           <div className="faq-list">{faqs.map(([q, a], i) => <div className={`faq-item ${openFaq === i ? "faq-active" : ""}`} key={q}><button onClick={() => setOpenFaq(openFaq === i ? -1 : i)}><span>{q}</span><ChevronDown size={19}/></button>{openFaq === i && <p>{a}</p>}</div>)}</div>
         </div>
       </section>
 
-      <section className="cta-section"><div className="container cta-inner"><div><div className="eyebrow eyebrow-light">READY WHEN YOU ARE</div><h2>Yuk, bikin sepatu<br/>lebih <span>fresh.</span></h2><p>Kirim foto atau ceritakan kondisi sepatumu. Kami bantu rekomendasikan perawatannya.</p></div><a className="btn btn-white btn-large" href={waLink("Halo Sikat., saya ingin konsultasi perawatan sepatu.")} target="_blank" rel="noreferrer"><MessageCircle size={19}/> Chat Sikat. sekarang <ArrowUpRight size={18}/></a></div></section>
+      <section className="cta-section"><div className="container cta-inner"><div><div className="eyebrow eyebrow-light">READY WHEN YOU ARE</div><h2>Yuk, bikin sepatu<br/>lebih <span>fresh.</span></h2><p>Kirim foto atau ceritakan kondisi sepatumu. Kami bantu rekomendasikan perawatannya.</p></div><a className="btn btn-white btn-large" href={waLink("Halo Langkah Segar., saya ingin konsultasi perawatan sepatu.")} target="_blank" rel="noreferrer"><MessageCircle size={19}/> Chat Sikat. sekarang <ArrowUpRight size={18}/></a></div></section>
     </main>
 
     <footer className="footer">
