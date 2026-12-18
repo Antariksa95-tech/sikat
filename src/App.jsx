@@ -100,7 +100,7 @@ function App() {
                   <circle cx="491" cy="104" r="31" fill="#e4f3ff"/><circle cx="491" cy="104" r="13" fill="#7dd3fc"/>
                   <path d="M513 69 l8 -16 8 16 16 8 -16 8 -8 16 -8 -16 -16 -8z" fill="#0d6efd" opacity=".8"/>
                 </svg>
-                <span className="floating-chip"><Sparkles size={15}/> Clean care, good steps</span>
+                <span className="floating-chip"><Sparkles size={15}/> Clean care, fresh steps</span>
               </div>
               <div className="visual-bottom"><span>SIKAT. STANDARD</span><span>01 / CLEAN CARE</span></div>
             </div>
