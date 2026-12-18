@@ -33,8 +33,8 @@ function waLink(message = "Halo Sikat., saya ingin bertanya tentang layanan cuci
 }
 
 function Logo({ light = false }) {
-  return <a className={`logo ${light ? "logo-light" : ""}`} href="#home" aria-label="Sikat home">
-    <span>Sikat<span className="logo-dot">.</span></span>
+  return <a className={`logo ${light ? "logo-light" : ""}`} href="#home" aria-label="Langkah Segar home">
+    <span>Langkah Segar<span className="logo-dot">.</span></span>
     <small>SHOES CLEANING</small>
   </a>;
 }
